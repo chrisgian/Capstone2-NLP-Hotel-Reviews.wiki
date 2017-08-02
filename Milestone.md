@@ -38,6 +38,72 @@ The data for this project comes from a Kaggle Competition ([here](https://www.ka
 * Create the term frequency, inverse document frequency object
 * Create functions to tidy up each of the above steps.
 
+
+#### Preliminary Exploration:
+Exploring the data, I look at a few differences in word lengths across polarity and deceptiveness:
+![](https://github.com/chrisgian/Capstone2-NLP-Hotel-Reviews/blob/master/Images/deceptive%20vs%20truthful%20length.PNG?raw=true)
+![](https://github.com/chrisgian/Capstone2-NLP-Hotel-Reviews/blob/master/Images/hotel_polarity_length.PNG?raw=true)
+
+Initial hypothesis tests show the following results:
+1. Length does not differ across deceptiveness: 0.211, where our threshold is at the .025 level via two tail. 
+2. Length does differ across polarity: 0.00189, where our threshold is at the .025 level via two tail
+
+I also look at the top words in both truthful and genuine reviews
+**ndex**|**freq**
+:-----:|:-----:
+85|hotel
+22|room
+3|chicago
+92|stay
+54|would
+8|service
+108|staff
+98|one
+156|rooms
+43|like
+47|stayed
+240|great
+10|time
+263|get
+548|desk
+60|even
+120|us
+99|could
+75|experience
+389|night
+284|back
+231|place
+297|nice
+35|also
+94|clean
+
+101	hotel	1477
+13	room	1377
+69		622
+241	stay	597
+64	great	541
+56	chicago	483
+52	would	443
+174	staff	437
+36	service	377
+1	one	353
+0	stayed	347
+32	location	346
+27	us	338
+109	rooms	338
+2	night	307
+434	nice	284
+145	get	281
+81	bed	269
+199	desk	257
+49	good	254
+43	even	227
+497	like	224
+61	also	222
+292	bathroom	221
+394	could	215
+
+
 #### Prep
 During this stage, I will perform feature selection. This means choosing what type of stop words, and making various business rules as to which symbols are included or excluded. When I head into the model optimization phase, I may come back and include or exclude certain business rules as I benchmark efficiency. 
 
@@ -63,36 +129,5 @@ During this phase, I utilize LSI to to detect the relationships within documents
     * apply "mask" to dependent and indepdent arrays
 * use scikit-learn's Latent Dirichlet Allocation
 
-#### Test
-Here I acquire some sample text messages, transform, and predict their category affiliation: ham or spam.
-* check prediction accuracy by setting test to outcome and dividing by total object length
-* Show additional measure of accuracy such as Recall and Precision 
-* create sample text messages in a new list object
-    * apply stop words
-    * lower strings
-    * split the document into individual words 
-    * create bag of words using previously defined dictionary
-    * create term frequency inverse document frequency
-    * create data frame and use lsi model to project query (an unsupervised dimension reduction technique)
-    * Supervised learning by using LDA fit in sci kit learn.
-* Additional Data sets
-
-## Preliminary Exploration:
-* Stopwords Analysis : Hypothesis Testing three stopword lists show that there is a statistically significant difference in all three sets where the mean frequency of stop word occurrences show up in spam messages much more than non-spam messages. An explanation of this may be due to the nature of SMS text messages as it is a short-form communication medium rather than more formal one. 
-* Results of Exploration are located here:[SB Module 8.6: Exploring Data from Capstone](https://github.com/chrisgian/SB8-Statistical-Inference/blob/master/8.6%20-%20inference%20on%20capstone/8.6%20Apply%20inferential%20statistics%20to%20Capstone%20Project.ipynb)
-
-## Approach:
-* The Current Approach outlined above where I use LSI and LDA to fit the model yields a prediction accuracy of
-- 97.7% for the unseen test data set
-- 98% for the training data set
-- 100% for an external self-generated data set
-- Additional insights of creating confidence intervals for estimates: The goal of this is to see what range of values to expect if we draw additional samples from the population the data set was generated from. The results here show differences in accuracy, recall, and precision.  Where Recall shows the greatest measurement error.  
-
-### Additional Approaches:
-#### Unsupervised:
-- Change feature selection where I remove or add features
-- Because the indicators of Spam / Ham are skewed (13% Spam Texts), I could use methods to reweight the classes. For example, randomly generating new texts from spam texts to create equal classes. 
-#### Supervised:
-- Using other fit models such as Random Forest, Extreme Gradient Boosting, and Support Vector Machines
-
-
+## Benchmark Model
+![](https://github.com/chrisgian/Capstone2-NLP-Hotel-Reviews/blob/master/Images/initial_benchmark.PNG?raw=true)
