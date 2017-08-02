@@ -49,6 +49,8 @@ Initial hypothesis tests show the following results:
 2. Length does differ across polarity: 0.00189, where our threshold is at the .025 level via two tail
 
 I also look at the top words in both truthful and genuine reviews
+
+
 **ndex**|**freq**
 :-----:|:-----:
 85|hotel
@@ -75,33 +77,7 @@ I also look at the top words in both truthful and genuine reviews
 231|place
 297|nice
 35|also
-94|clean
-
-101	hotel	1477
-13	room	1377
-69		622
-241	stay	597
-64	great	541
-56	chicago	483
-52	would	443
-174	staff	437
-36	service	377
-1	one	353
-0	stayed	347
-32	location	346
-27	us	338
-109	rooms	338
-2	night	307
-434	nice	284
-145	get	281
-81	bed	269
-199	desk	257
-49	good	254
-43	even	227
-497	like	224
-61	also	222
-292	bathroom	221
-394	could	215
+**94**|**clean**
 
 
 #### Prep
