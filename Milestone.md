@@ -50,34 +50,27 @@ Initial hypothesis tests show the following results:
 
 I also look at the top words in both truthful and genuine reviews
 
-
-**ndex**|**freq**
-:-----:|:-----:
-85|hotel
-22|room
-3|chicago
-92|stay
-54|would
-8|service
-108|staff
-98|one
-156|rooms
-43|like
-47|stayed
-240|great
-10|time
-263|get
-548|desk
-60|even
-120|us
-99|could
-75|experience
-389|night
-284|back
-231|place
-297|nice
-35|also
-**94**|**clean**
+**Deceptive word**|**freq**|**Truthful word**|**freq**
+:-----:|:-----:|:-----:|:-----:
+hotel|1804|hotel|1477
+room|1387|room|1377
+chicago|1015| |622
+stay|702|stay|597
+would|473|great|541
+service|428|chicago|483
+staff|396|would|443
+one|350|staff|437
+…|…|…|…
+stare|2|suitcases|2
+david|2|truely|2
+sour|2|advertized|2
+virtual|2|celebrated|2
+scale|2|recieved|2
+milk|2|compare|2
+accent|2|rethink|2
+lebron|2|scored|2
+awaiting|2|cause|2
+**los**|**2**|**remain**|**2**
 
 
 #### Prep
