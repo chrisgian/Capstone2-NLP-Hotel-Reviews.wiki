@@ -100,3 +100,6 @@ During this phase, I utilize LSI to to detect the relationships within documents
 
 ## Benchmark Model
 ![](https://github.com/chrisgian/Capstone2-NLP-Hotel-Reviews/blob/master/Images/initial_benchmark.PNG?raw=true)
+
+#### Next Steps:
+Currently, the model only considers supervision on topics versus labels. A more sophisticated method would be to utilize the hotels, sources, and polarity. Beyond this, testing additional stop words and implementing a k-folds test may be helpful as well. 
