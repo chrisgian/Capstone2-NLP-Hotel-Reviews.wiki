@@ -116,16 +116,14 @@ X3. Topic Vectors + Parts of Speech Tagging + Dummy variables of hotel and polar
 ![](https://github.com/chrisgian/Capstone2-NLP-Hotel-Reviews/blob/master/Images/set_3_results.PNG?raw=true)
 
 # Recommendations for further research
-Here
+The results above suggest that the model performs fairly well under Latent Discriminant Analysis, yet here are some areas of improvement and/or further areas of research. 
 
-1. 
+1. Word misspellings in feature engineering. Train the models with a misspelling indicator, as this could be a feature that might be important. 
 
-2. 
+2. Look at this data across time -- there could be difference in detecting spam based on information around the time period -- for example, will adding month pick up information about holidays and the holiday vacation experience that could help detect fake reviews. 
 
-3. 
+3. Would having transaction data on each review show interesting results -- for example, the time of each post, and location of the IP address that sent the post. 
 
 ## Conclusion
-Here
+The above work shows that this model is promising, that LSI itself does a lot of work in allowing the model to predict deceptive and genuine reviews. Interestingly, adding additional variables does not do a whole lot in improving the models. This could change as features that are derived from each post (such as IP and time of posting). 
 
-## Accompanying Deliverable:
-Here
