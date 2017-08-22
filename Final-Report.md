@@ -91,20 +91,34 @@ During this stage, I will perform feature selection. This means choosing what ty
 
 
 #### Model
-During this phase, I utilize LSI to to detect the relationships within documents and words. I then use LDA to do prediction and fit my model. 
+During this phase, I utilize LSI to to detect the relationships within documents and words. 
+
 * Perform latent semantic indexing using gensim
-* Create a dependent and independent variable objets
-    * create a "mask" which is an array of non-missing observations
-    * apply "mask" to dependent and indepdent arrays
-* use scikit-learn's Latent Dirichlet Allocation
+
+Six Models are compared:
+1. Logistic Regression
+2. Linear Discriminant Analysis
+3. K Nearest Neighbor Classification
+4. Decision Trees
+5. Naive Bayes
+6. Support Vector Classifier
+
+10-Folds Cross validation is executed for each model above. Where the idea is that the model is trained 10 different ways, using 10 slices of evenly separated data once each as tests data sets. The results are averaged and scores are output below for each of the following datasets:
+
+X1. Topic Vectors Only (300)
+X2. Topic Vectors + Parts of Speech Tagging
+X3. Topic Vectors + Parts of Speech Tagging + Dummy variables of hotel and polarity.
 
 ## Benchmark Model
-![](https://github.com/chrisgian/Capstone2-NLP-Hotel-Reviews/blob/master/Images/initial_benchmark.PNG?raw=true)
+
+![](https://github.com/chrisgian/Capstone2-NLP-Hotel-Reviews/blob/master/Images/set_1_results.PNG?raw=true)
+![](https://github.com/chrisgian/Capstone2-NLP-Hotel-Reviews/blob/master/Images/set_2_results.PNG?raw=true)
+![](https://github.com/chrisgian/Capstone2-NLP-Hotel-Reviews/blob/master/Images/set_3_results.PNG?raw=true)
 
 # Recommendations for further research
 Here
 
-1.
+1. 
 
 2. 
 
