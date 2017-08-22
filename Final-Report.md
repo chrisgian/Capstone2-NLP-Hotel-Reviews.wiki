@@ -106,7 +106,9 @@ Six Models are compared:
 10-Folds Cross validation is executed for each model above. Where the idea is that the model is trained 10 different ways, using 10 slices of evenly separated data once each as tests data sets. The results are averaged and scores are output below for each of the following datasets:
 
 X1. Topic Vectors Only (300)
+
 X2. Topic Vectors + Parts of Speech Tagging
+
 X3. Topic Vectors + Parts of Speech Tagging + Dummy variables of hotel and polarity.
 
 ## Benchmark Model
